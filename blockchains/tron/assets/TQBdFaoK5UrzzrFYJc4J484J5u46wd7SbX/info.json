@@ -1,0 +1,11 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "type": "TRC20",
+  "decimals": 6,
+  "description": "Tether USD",
+  "website": "https://tether.to",
+  "explorer": "https://tronscan.io/#/token20/TQBdFaoK5UrzzrFYJc4J484J5u46wd7SbX",
+  "status": "active",
+  "id": "TQBdFaoK5UrzzrFYJc4J484J5u46wd7SbX"
+}
